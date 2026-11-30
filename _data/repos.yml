@@ -3,12 +3,12 @@
 - name: FaithMIL
   full_name: PRAISELab-PicusLab/FaithMIL
   url: https://github.com/PRAISELab-PicusLab/FaithMIL
-  description: ''
+  description: Faithful explanations in multi-scale MIL for prostate cancer recurrence prediction from H&E slides
   homepage: null
   language: Python
   stars: 0
   topics: []
-  pushed_at: '2026-11-20'
+  pushed_at: '2026-11-27'
   source: PRAISELab-PicusLab
 - name: VeriECG
   full_name: PRAISELab-PicusLab/VeriECG
